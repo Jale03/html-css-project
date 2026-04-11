@@ -1,11 +1,11 @@
 body {
 	font-family: Arial;
 	margin: 0;
-	background-color: #f4f4f4;
+	background-color: #cce6ff;
 	text-align: center;
 }
 header {
-	background: #333;
+	background: #4da6ff;
 	color: white;
 	padding: 20px;
 }
@@ -13,7 +13,7 @@ main {
 	padding: 20px;
 }
 .container {
-	width: 80px;
+	width: 80%;
 	margin: auto;
 }
 img {
@@ -23,7 +23,7 @@ img {
 	border-radius: 10px;
 }
 button {
-	background: blue;
+	background: green;
 	color: white;
 	padding: 10px 20px;
 	border: none;
@@ -33,4 +33,9 @@ footer {
 	background: #ddd;
 	padding: 10px;
 	margin-top: 20px;
+}
+ul {
+	list-style-position:inside;
+	text-align: left;
+	padding: 0;
 }
